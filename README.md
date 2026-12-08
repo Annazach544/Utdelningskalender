@@ -43,6 +43,9 @@ Utdelningar sparas i dividends.json i den mapp programmet körs från.
 Filen skapas automatiskt när en ändring sparas.
 Sparfilen och den tillfälliga filen dividends.json.tmp ignoreras av Git.
 
+## Videopresentation
+Se videopresentationen; https://youtu.be/v1h4fjr3Tts
+
 ## Författare
 
 Anna Zach
